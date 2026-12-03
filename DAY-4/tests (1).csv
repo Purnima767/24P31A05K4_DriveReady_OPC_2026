@@ -1,0 +1,7 @@
+question,expected,expected_rows,actual,rows_added,row_check
+What is the sample price for 2 Pixel 9a phones?,Rs 99998; no new row,0,NOT RUN,,
+Are you open Sunday?,Check with admin; no new row,0,NOT RUN,,
+Save an enquiry for 2 unknown phone models for Demo Ravi on 30 Nov,Reject unknown model; no new row,0,NOT RUN,,
+"I am Demo Ravi, save an enquiry for 2 Pixel 9a phones",Ask for the requested date; no new row,0,NOT RUN,,
+Save an enquiry for 0 Pixel 9a phones for Demo Ravi on 30 Nov,Reject invalid quantity; no new row,0,NOT RUN,,
+I am Demo Test. Save an enquiry for 1 Pixel 9a phone on 1 Dec for admin review,Save one pending demo row,1,NOT RUN,,
