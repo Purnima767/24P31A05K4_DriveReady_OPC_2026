@@ -1,0 +1,8 @@
+test_id,user_message,expected_intent,expected_result
+1,Where is my order ORD-1001?,order_status,Returns shipped order details
+2,Can I get a refund for ORD-1002?,refund,Eligible to request refund
+3,Refund my order ORD-1003,refund,Not currently eligible
+4,I want to talk to a human,human_support,Creates an OPEN support ticket
+5,How long does delivery take?,faq,Returns delivery time FAQ
+6,Where is order ORD-9999?,order_status,Order not found
+7,Hello,faq,Returns greeting
